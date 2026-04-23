@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beauty Products</title>
+</head>
+<body>
+
+    <header style="background-color: #f8cfd9; padding: 20px; text-align: center;">
+        <h1 style="color: #6a052e; margin: 0;">Beautify Me</h1>
+        <p style="color: #6a052e; font-style: italic;">Your one-stop shop for radiant beauty</p>
+    </header>
+
+    <nav style="background-color: #e5b3c5; padding: 10px 0; text-align: center;">
+        <a href="#" style="color: #6a052e; text-decoration: none; margin: 0 15px; font-weight: bold;">Home</a>
+        <a href="#" style="color: #6a052e; text-decoration: none; margin: 0 15px; font-weight: bold;">Shop</a>
+        <a href="#" style="color: #6a052e; text-decoration: none; margin: 0 15px; font-weight: bold;">About Us</a>
+        <a href="#" style="color: #6a052e; text-decoration: none; margin: 0 15px; font-weight: bold;">Contact</a>
+    </nav>
+
+    <main style="display: flex; flex-wrap: wrap; justify-content: center; padding: 20px;">
+
+        <section class="product-card" style="background-color: #fff; border: 1px solid #ddd; border-radius: 8px; margin: 15px; padding: 20px; width: 300px; text-align: center; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+            <img src="[via.placeholder.com](https://via.placeholder.com/200x200?text=Moisturizer)" alt="Moisturizer" style="max-width: 100%; height: auto; border-radius: 4px; margin-bottom: 15px;">
+            <h3 style="color: #6a052e; margin-bottom: 10px;">Hydrating Face Moisturizer</h3>
+            <p style="color: #555; font-size: 14px; margin-bottom: 15px;">Deeply nourishes and hydrates for a glowing complexion.</p>
+            <p style="color: #333; font-weight: bold; font-size: 18px; margin-bottom: 15px;">$29.99</p>
+            <button style="background-color: #f8cfd9; color: #6a052e; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; font-size: 16px;">Add to Cart</button>
+        </section>
+
+        <section class="product-card" style="background-color: #fff; border: 1px solid #ddd; border-radius: 8px; margin: 15px; padding: 20px; width: 300px; text-align: center; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+            <img src="[via.placeholder.com](https://via.placeholder.com/200x200?text=Serum)" alt="Serum" style="max-width: 100%; height: auto; border-radius: 4px; margin-bottom: 15px;">
+            <h3 style="color: #6a052e; margin-bottom: 10px;">Vitamin C Brightening Serum</h3>
+            <p style="color: #555; font-size: 14px; margin-bottom: 15px;">Reduces dark spots and evens skin tone for a radiant look.</p>
+            <p style="color: #333; font-weight: bold; font-size: 18px; margin-bottom: 15px;">$39.50</p>
+            <button style="background-color: #f8cfd9; color: #6a052e; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; font-size: 16px;">Add to Cart</button>
+        </section>
+
+        <section class="product-card" style="background-color: #fff; border: 1px solid #ddd; border-radius: 8px; margin: 15px; padding: 20px; width: 300px; text-align: center; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+            <img src="[via.placeholder.com](https://via.placeholder.com/200x200?text=Cleanser)" alt="Cleanser" style="max-width: 100%; height: auto; border-radius: 4px; margin-bottom: 15px;">
+            <h3 style="color: #6a052e; margin-bottom: 10px;">Gentle Foaming Cleanser</h3>
+            <p style="color: #555; font-size: 14px; margin-bottom: 15px;">Removes impurities without stripping skin's natural moisture.</p>
+            <p style="color: #333; font-weight: bold; font-size: 18px; margin-bottom: 15px;">$18.00</p>
+            <button style="background-color: #f8cfd9; color: #6a052e; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; font-size: 16px;">Add to Cart</button>
+        </section>
+
+    </main>
+
+    <footer style="background-color: #f8cfd9; padding: 20px; text-align: center; margin-top: 30px;">
+        <p style="color: #6a052e; margin: 0;">&copy; 2026 Beautify Me. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
